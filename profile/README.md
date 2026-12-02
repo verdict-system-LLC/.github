@@ -1,34 +1,30 @@
 <div align="center">
 
-<img src="https://sentinel-nexusstudio.com/logo.png" alt="Nexus Studio" width="64" height="64">
+<img src="https://nexusstudioqa.com/logo.png" alt="Nexus StudioQA" width="64" height="64">
 
 ## Verdict System LLC
 
-**Makers of [Nexus Studio](https://sentinel-nexusstudio.com): the QA studio that runs on your own machines.**
+**Makers of [Nexus StudioQA](https://nexusstudioqa.com): hybrid test automation for Playwright, Selenium and pytest.**
 
-[![Website](https://img.shields.io/badge/sentinel--nexusstudio.com-14b8a6)](https://sentinel-nexusstudio.com)
+[![Website](https://img.shields.io/badge/nexusstudioqa.com-14b8a6)](https://nexusstudioqa.com)
 [![Examples](https://img.shields.io/badge/examples-nexus--studio--examples-0f766e?logo=github)](https://github.com/verdict-system-LLC/nexus-studio-examples)
-[![Trial](https://img.shields.io/badge/14--day_trial-start-0f766e)](https://sentinel-nexusstudio.com/pricing)
+[![Free trial](https://img.shields.io/badge/free_trial-no_card-0f766e)](https://nexusstudioqa.com/pricing)
 
 </div>
 
-Nexus Studio is a Windows desktop app for QA teams. It records, writes and imports **Playwright, Selenium and pytest**
-tests, runs them on Chromium, Firefox, WebKit and real Android phones, and gives every run **one of 14 verdicts**
-instead of pass or fail. Every failure files its report, metadata, raw log, screenshot and, for real failures, its
-video, sealed in a SHA-256 chain. Tests, evidence and history stay on your machines.
+Nexus StudioQA is a hybrid test automation platform. Teams run their Playwright, Selenium and pytest
+tests on their own machines with the self-hosted Studio (Windows 11; the engine also runs in Docker or
+on a Linux server over SSH), or in Nexus Cloud, which is in early access. Every run ends in one of
+**15 verdicts** instead of pass or fail, and every failure keeps its report, log, screenshot and, for
+real failures, its video, optionally sealed in a SHA-256 chain of custody.
 
-```mermaid
-flowchart LR
-    T[Your Playwright, Selenium<br/>or pytest test] --> R[Run on your machines]
-    R --> V{{14 verdicts}}
-    V --> E[(Sealed evidence)]
-    V --> H[(History and risk ranking)]
-```
+Your tests stay standard Playwright, Selenium and pytest files. There is no proprietary format to migrate out of.
 
 | | |
 |---|---|
-| **See the code it writes** | [nexus-studio-examples](https://github.com/verdict-system-LLC/nexus-studio-examples): one test per verdict, runnable without the Studio |
-| **How verdicts are decided** | [sentinel-nexusstudio.com/docs/verdicts](https://sentinel-nexusstudio.com/docs/verdicts) |
-| **Support** | 24/7, first response in under 8 hours; every release supported for 1 year ([details](https://sentinel-nexusstudio.com/trust)) |
+| **See the tests it writes** | [nexus-studio-examples](https://github.com/verdict-system-LLC/nexus-studio-examples) |
+| **The 15 verdicts** | [nexusstudioqa.com/docs/verdicts](https://nexusstudioqa.com/docs/verdicts) |
+| **Where tests run** | [nexusstudioqa.com/hybrid-qa](https://nexusstudioqa.com/hybrid-qa) |
+| **Pricing** | [per machine, every feature on every plan](https://nexusstudioqa.com/pricing) |
 
-<sub>Not related to Nexus Studios, the creative studio.</sub>
+Not related to Nexus Studios (the creative studio) or Sonatype Nexus.
